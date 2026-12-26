@@ -1,7 +1,7 @@
 {
   "source": "verified public @basiryazd and attributed RSS titles",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-26T14:28:36.916406+00:00",
+  "updated_at": "2026-12-26T19:03:09.272911+00:00",
   "reports": [
     {
       "message_id": "3846",
@@ -22,6 +22,12 @@
       "source": "ایتا | بصیر یزد"
     },
     {
+      "message_id": "3842",
+      "text": "حضور پر شور مردم و دانش آموزان معتکف در موکب رهبر شهید در میدان سید گلسرخ 📷 #گزارش_ویدئویی #به_توان_مردم #قرارگاه_حضرت_بقیه_الله قرارگاه رسانه‌ای حضرت بقیه الله(عج) https://eitaa.com/basiryazd",
+      "url": "https://eitaa.com/basiryazd/3842",
+      "source": "ایتا | بصیر یزد"
+    },
+    {
       "message_id": "3840",
       "text": "https://hamoonapp.ir/r/skw12S/basiryazd با کد بالا در هامون ثبت نام کنید و قبوض خود را رایگان کنید و کلی جوائز برنده شوید",
       "url": "https://eitaa.com/basiryazd/3840",
@@ -36,10 +42,10 @@
   ],
   "news": [
     {
-      "title": "میراث فرهنگی بدون مردم ماندگار نمی‌شود؛ ضرورت تقویت مشارکت اجتماعی",
-      "url": "https://www.tasnimnews.ir/fa/news/1405/10/05/3781015/%D9%85%DB%8C%D8%B1%D8%A7%D8%AB-%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%85%D8%B1%D8%AF%D9%85-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1-%D9%86%D9%85%DB%8C-%D8%B4%D9%88%D8%AF-%D8%B6%D8%B1%D9%88%D8%B1%D8%AA-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D9%85%D8%B4%D8%A7%D8%B1%DA%A9%D8%AA-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%DB%8C",
+      "title": "صنایع و خیرین مرکزی به میدان حمایت از افراد دارای معلولیت آمدند",
+      "url": "https://www.tasnimnews.ir/fa/news/1405/10/05/3781660/%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D9%88-%D8%AE%DB%8C%D8%B1%DB%8C%D9%86-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D8%A8%D9%87-%D9%85%DB%8C%D8%AF%D8%A7%D9%86-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-%D8%A7%D9%81%D8%B1%D8%A7%D8%AF-%D8%AF%D8%A7%D8%B1%D8%A7%DB%8C-%D9%85%D8%B9%D9%84%D9%88%D9%84%DB%8C%D8%AA-%D8%A2%D9%85%D8%AF%D9%86%D8%AF",
       "source": "خبرگزاری تسنیم",
-      "published": "2026-12-26T07:08:28+00:00",
+      "published": "2026-12-26T15:55:12+00:00",
       "local": false
     }
   ]
